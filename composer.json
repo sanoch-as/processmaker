@@ -135,7 +135,6 @@
                 "package-zj-sonymusic": "dev-fall",
                 "pm-platform": "dev-fall",
                 "package-zj-nas": "dev-fall",
-                "package-plg": "0.14.0",
                 "package-accessibility": "1.0.0",
                 "package-zj-birmingham": "dev-main",
                 "package-tce": "dev-master",
@@ -143,6 +142,8 @@
                 "package-sis-integration": "1.0.0"
             },
             "enterprise": {
+                "package-plg": "dev-master",
+                "package-sis-integration": "1.0.0",
                 "connector-docusign": "1.11.0",
                 "connector-idp": "1.14.0",
                 "connector-pdf-print": "1.23.0",
